@@ -1,0 +1,12 @@
+data/
+outputs/models/
+__pycache__/
+*.py[cod]
+.env
+*.pkl
+*.egg-info/
+dist/
+build/
+.venv/
+.idea/
+*.ipynb_checkpoints
